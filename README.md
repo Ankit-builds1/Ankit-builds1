@@ -226,9 +226,9 @@ Python · NVIDIA API
 ## ⚡ &nbsp;Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#1](https://github.com/Ankit-builds1/Auralis/pull/1) in [Ankit-builds1/Auralis](https://github.com/Ankit-builds1/Auralis)
-2. 💪 Opened PR [#1](https://github.com/Ankit-builds1/Auralis/pull/1) in [Ankit-builds1/Auralis](https://github.com/Ankit-builds1/Auralis)
-3. ❗ Opened issue [#70](https://github.com/Ankit-builds1/omnisight-forge/issues/70) in [Ankit-builds1/omnisight-forge](https://github.com/Ankit-builds1/omnisight-forge)
+1. 💪 Opened PR [#1](https://github.com/Ankit-builds1/shopledger-legacy-workshop/pull/1) in [Ankit-builds1/shopledger-legacy-workshop](https://github.com/Ankit-builds1/shopledger-legacy-workshop)
+2. 🎉 Merged PR [#1](https://github.com/Ankit-builds1/Auralis/pull/1) in [Ankit-builds1/Auralis](https://github.com/Ankit-builds1/Auralis)
+3. 💪 Opened PR [#1](https://github.com/Ankit-builds1/Auralis/pull/1) in [Ankit-builds1/Auralis](https://github.com/Ankit-builds1/Auralis)
 4. 🔒 Closed issue [#68](https://github.com/Ankit-builds1/omnisight-forge/issues/68) in [Ankit-builds1/omnisight-forge](https://github.com/Ankit-builds1/omnisight-forge)
 5. 🔒 Closed issue [#65](https://github.com/Ankit-builds1/omnisight-forge/issues/65) in [Ankit-builds1/omnisight-forge](https://github.com/Ankit-builds1/omnisight-forge)
 <!--END_SECTION:activity-->
