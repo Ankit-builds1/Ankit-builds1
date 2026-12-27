@@ -226,11 +226,11 @@ Python · NVIDIA API
 ## ⚡ &nbsp;Recent Activity
 
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#19](https://github.com/Ankit-builds1/agentproof-ai/pull/19) in [Ankit-builds1/agentproof-ai](https://github.com/Ankit-builds1/agentproof-ai)
-2. 🎉 Merged PR [#18](https://github.com/Ankit-builds1/agentproof-ai/pull/18) in [Ankit-builds1/agentproof-ai](https://github.com/Ankit-builds1/agentproof-ai)
-3. 💪 Opened PR [#18](https://github.com/Ankit-builds1/agentproof-ai/pull/18) in [Ankit-builds1/agentproof-ai](https://github.com/Ankit-builds1/agentproof-ai)
-4. 💪 Opened PR [#17](https://github.com/Ankit-builds1/agentproof-ai/pull/17) in [Ankit-builds1/agentproof-ai](https://github.com/Ankit-builds1/agentproof-ai)
-5. 💪 Opened PR [#16](https://github.com/Ankit-builds1/agentproof-ai/pull/16) in [Ankit-builds1/agentproof-ai](https://github.com/Ankit-builds1/agentproof-ai)
+1. 🚀 Published release [WakeQuill 0.4.0 · Browser evidence and resumable discovery](https://github.com/Ankit-builds1/wakequill/releases/tag/v0.4.0) in [Ankit-builds1/wakequill](https://github.com/Ankit-builds1/wakequill)
+2. 🚀 Published release [WakeQuill 0.3.0 · Claude Code setup and deployment audits](https://github.com/Ankit-builds1/wakequill/releases/tag/v0.3.0) in [Ankit-builds1/wakequill](https://github.com/Ankit-builds1/wakequill)
+3. 🚀 Published release [WakeQuill 0.2.0 · Account discovery](https://github.com/Ankit-builds1/wakequill/releases/tag/v0.2.0) in [Ankit-builds1/wakequill](https://github.com/Ankit-builds1/wakequill)
+4. 🚀 Published release [WakeQuill 0.1.0](https://github.com/Ankit-builds1/wakequill/releases/tag/v0.1.0) in [Ankit-builds1/wakequill](https://github.com/Ankit-builds1/wakequill)
+5. 💪 Opened PR [#19](https://github.com/Ankit-builds1/agentproof-ai/pull/19) in [Ankit-builds1/agentproof-ai](https://github.com/Ankit-builds1/agentproof-ai)
 <!--END_SECTION:activity-->
 
 <sub>↑ This list rewrites itself every 6 hours from my public GitHub events.</sub>
