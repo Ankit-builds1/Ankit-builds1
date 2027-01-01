@@ -226,11 +226,11 @@ Python · NVIDIA API
 ## ⚡ &nbsp;Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#13](https://github.com/nishanroy561/Anvil/issues/13#issuecomment-8198521453) in [nishanroy561/Anvil](https://github.com/nishanroy561/Anvil)
-2. 🎉 Merged PR [#4](https://github.com/anjalikumari09/PrismPM/pull/4) in [anjalikumari09/PrismPM](https://github.com/anjalikumari09/PrismPM)
-3. 💪 Opened PR [#4](https://github.com/anjalikumari09/PrismPM/pull/4) in [anjalikumari09/PrismPM](https://github.com/anjalikumari09/PrismPM)
-4. 🎉 Merged PR [#2](https://github.com/anjalikumari09/PrismPM/pull/2) in [anjalikumari09/PrismPM](https://github.com/anjalikumari09/PrismPM)
-5. 💪 Opened PR [#2](https://github.com/anjalikumari09/PrismPM/pull/2) in [anjalikumari09/PrismPM](https://github.com/anjalikumari09/PrismPM)
+1. 🎉 Merged PR [#4](https://github.com/Ankit-builds1/community-sos-platform/pull/4) in [Ankit-builds1/community-sos-platform](https://github.com/Ankit-builds1/community-sos-platform)
+2. 💪 Opened PR [#4](https://github.com/Ankit-builds1/community-sos-platform/pull/4) in [Ankit-builds1/community-sos-platform](https://github.com/Ankit-builds1/community-sos-platform)
+3. 🎉 Merged PR [#3](https://github.com/Ankit-builds1/community-sos-platform/pull/3) in [Ankit-builds1/community-sos-platform](https://github.com/Ankit-builds1/community-sos-platform)
+4. 💪 Opened PR [#3](https://github.com/Ankit-builds1/community-sos-platform/pull/3) in [Ankit-builds1/community-sos-platform](https://github.com/Ankit-builds1/community-sos-platform)
+5. 💪 Opened PR [#1](https://github.com/navyavaddireddy26/road-damage-mapper/pull/1) in [navyavaddireddy26/road-damage-mapper](https://github.com/navyavaddireddy26/road-damage-mapper)
 <!--END_SECTION:activity-->
 
 <sub>↑ This list rewrites itself every 6 hours from my public GitHub events.</sub>
